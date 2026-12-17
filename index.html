@@ -1,0 +1,327 @@
+<!doctype html>
+<html lang="es" data-theme="oscuro">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Waldo Presentación · Ingeniero de Sistemas y Analista de Datos</title>
+  <meta name="description" content="Portafolio de Waldo Maykin Presentación Lino: Ingeniero de Sistemas, Magíster en TIC, desarrollador y analista de datos especializado en Power BI y SQL Server.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script>
+    // Aplica el estilo guardado antes de pintar la página
+    try { var t = localStorage.getItem('tema'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
+  </script>
+</head>
+<body>
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+
+  <header class="nav">
+    <div class="wrap nav__inner">
+      <a class="logo" href="#inicio">~/waldo</a>
+      <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+      <nav id="menu" class="nav__menu" aria-label="Principal">
+        <a href="#proyectos">./proyectos</a>
+        <a href="#experiencia">./experiencia</a>
+        <a href="#stack">./stack</a>
+        <a href="#sobre">./sobre-mí</a>
+        <a href="#contacto">./contacto</a>
+      </nav>
+      <div class="themes" role="group" aria-label="Cambiar estilo">
+        <button type="button" data-set-theme="oscuro" aria-label="Estilo oscuro" title="Oscuro"><span class="sw sw--oscuro"></span></button>
+        <button type="button" data-set-theme="claro" aria-label="Estilo claro" title="Claro"><span class="sw sw--claro"></span></button>
+        <button type="button" data-set-theme="datos" aria-label="Estilo panel de datos" title="Panel de datos"><span class="sw sw--datos"></span></button>
+      </div>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <section id="inicio" class="hero wrap">
+      <div class="hero__text">
+        <p class="mono muted">$ whoami</p>
+        <h1>Hola, soy Waldo.<br><span class="accent">Ingeniero de Sistemas, programador</span><br>y analista de datos.</h1>
+        <p class="lead">Magíster en Tecnologías de la Información y Comunicación. Desarrollo backends en Python, sistemas web, dashboards y reportes automatizados que convierten datos en decisiones. Mi experiencia viene de salud y educación pública, pero construyo herramientas para cualquier sector.</p>
+        <div class="actions">
+          <a class="btn btn--primary" href="#proyectos">Ver proyectos</a>
+          <a class="btn btn--whatsapp" href="https://wa.me/51910536928?text=Hola%20Waldo%2C%20vi%20tu%20portafolio%20y%20me%20gustar%C3%ADa%20conversar." target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.66 15l-1.3 4.76 4.88-1.28A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.18-1.14l-.3-.18-2.9.76.78-2.83-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.14c-.25-.12-1.46-.72-1.69-.8-.23-.08-.39-.12-.55.12-.16.25-.63.8-.78.96-.14.16-.29.18-.53.06a6.7 6.7 0 0 1-3.32-2.9c-.25-.43.25-.4.72-1.33.08-.16.04-.3-.02-.42l-.75-1.8c-.2-.48-.4-.41-.55-.42h-.47a.9.9 0 0 0-.65.3 2.74 2.74 0 0 0-.86 2.04 4.76 4.76 0 0 0 1 2.53 10.9 10.9 0 0 0 4.18 3.7c1.56.67 2.17.73 2.95.61.47-.07 1.46-.6 1.67-1.18.2-.58.2-1.08.14-1.18-.06-.1-.22-.16-.47-.28Z"/></svg> WhatsApp</a>
+          <a class="btn btn--ghost" href="assets/CV_Waldo_Presentacion.pdf" download>Descargar CV</a>
+        </div>
+        <ul class="facts">
+          <li><strong>Mg.</strong><span>en TIC · UNHEVAL</span></li>
+          <li><strong>CIP</strong><span>Ingeniero colegiado</span></li>
+          <li><strong>4+ años</strong><span>en TI y datos</span></li>
+        </ul>
+      </div>
+      <figure class="hero__photo">
+        <div class="hero__photo-frame">
+          <img src="assets/foto-waldo.jpg" alt="Foto de Waldo Presentación" width="560" height="560">
+        </div>
+        <figcaption>
+          <strong>Waldo Presentación</strong>
+          <span>Ing. de Sistemas · Mg. en TIC</span>
+          <span class="mono status"><i aria-hidden="true"></i>Huánuco, Perú · disponible</span>
+        </figcaption>
+      </figure>
+    </section>
+
+    <section id="proyectos" class="wrap section">
+      <h2 class="section__title">// proyectos destacados</h2>
+
+      <article class="project reveal">
+        <div class="project__frame">
+          <div class="project__bar" aria-hidden="true"><span></span><span></span><span></span><em class="mono">siguesalud.com</em></div>
+          <a href="https://siguesalud.com/" target="_blank" rel="noopener"><img class="project__main-img" src="assets/sigue-inicio.jpg" alt="Página de inicio de SIGUE con cifras de gestantes, población atendida, planificación familiar y salud mental" loading="lazy" width="1600" height="900"></a>
+          <div class="thumbs" role="group" aria-label="Capturas de SIGUE">
+            <button type="button" aria-pressed="true" data-src="assets/sigue-inicio.jpg" data-alt="Página de inicio de SIGUE con cifras de gestantes, población atendida, planificación familiar y salud mental"><img src="assets/sigue-inicio.jpg" alt="" loading="lazy" width="1600" height="900"><span>Inicio</span></button>
+            <button type="button" aria-pressed="false" data-src="assets/sigue-indicadores.jpg" data-alt="Resultados de los indicadores FED 2026-2027 y Convenio de Gestión en SIGUE"><img src="assets/sigue-indicadores.jpg" alt="" loading="lazy" width="1600" height="900"><span>Indicadores FED</span></button>
+            <button type="button" aria-pressed="false" data-src="assets/sigue-seguimiento.jpg" data-alt="Módulo de seguimiento de la gestante en SIGUE, con datos personales ocultos"><img src="assets/sigue-seguimiento.jpg" alt="" loading="lazy" width="1600" height="900"><span>Seguimiento nominal</span></button>
+          </div>
+        </div>
+        <div class="project__body">
+          <div class="project__main">
+            <p class="mono accent tag">sistema web · salud pública · en producción</p>
+            <h3>SIGUE · Seguimiento integral de salud</h3>
+            <p>Sistema web que desarrollé para la Red de Salud Puerto Inca. Convierte las tramas del HIS MINSA en el seguimiento de cada persona según su paquete de atención: gestantes, anemia, planificación familiar, salud mental y adolescentes, en 36 establecimientos de 5 distritos.</p>
+            <div class="project__links">
+              <a class="btn btn--primary" href="https://siguesalud.com/" target="_blank" rel="noopener">Visitar SIGUE ↗</a>
+            </div>
+          </div>
+          <div class="project__side">
+            <ul class="bullets">
+              <li>Carga de tramas HIS y padrón de población, con cálculo automático de indicadores.</li>
+              <li>Cifras públicas por año, distrito y programa, sin datos personales.</li>
+              <li>Acceso con usuario para que cada equipo vea a quién citar y qué corregir.</li>
+            </ul>
+            <p class="mono chips"><span>Desarrollo web</span><span>Base de datos</span><span>HIS MINSA</span></p>
+          </div>
+        </div>
+      </article>
+
+      <article class="project reveal">
+        <div class="project__frame">
+          <div class="project__bar" aria-hidden="true"><span></span><span></span><span></span><em class="mono">Power BI · Convenio FED 2026</em></div>
+          <a href="https://app.powerbi.com/view?r=eyJrIjoiYjY1NTVhMjItM2NhYS00ZjQ3LTgyMzUtZmFlOTE0ZmQ2ZmRiIiwidCI6IjQzYzEyNGRiLWYyMzAtNGI4Ni05NDlkLTVhMGQyYTZhN2Y3MSJ9" target="_blank" rel="noopener"><img src="assets/dashboard-fed-puerto-inca.jpg" alt="Dashboard de Power BI del Indicador Convenio FED 2026 con tarjetas de avance y meta por indicador" loading="lazy" width="1429" height="802"></a>
+        </div>
+        <div class="project__body">
+          <div class="project__main">
+            <p class="mono accent tag">power bi · salud pública</p>
+            <h3>Tablero de seguimiento del Convenio FED 2026</h3>
+            <p>Dashboard para la Red de Salud Puerto Inca que monitorea los 14 indicadores del Convenio FED dirigidos a gestantes, niños y adolescentes. Cada tarjeta muestra el % de avance frente a la meta, con colores según el cumplimiento, y lleva al detalle de cada indicador.</p>
+            <div class="project__links">
+              <a class="btn btn--primary" href="https://app.powerbi.com/view?r=eyJrIjoiYjY1NTVhMjItM2NhYS00ZjQ3LTgyMzUtZmFlOTE0ZmQ2ZmRiIiwidCI6IjQzYzEyNGRiLWYyMzAtNGI4Ni05NDlkLTVhMGQyYTZhN2Y3MSJ9" target="_blank" rel="noopener">Ver dashboard en vivo ↗</a>
+            </div>
+          </div>
+          <div class="project__side">
+            <ul class="bullets">
+              <li>Filtros por MicroRed, establecimiento y mes de evaluación.</li>
+              <li>Navegación por indicador y guía de uso integrada.</li>
+              <li>Exportación de archivo plano para consolidar reportes.</li>
+            </ul>
+            <p class="mono chips"><span>Power BI</span><span>SQL Server</span><span>HIS MINSA</span><span>Lenguaje M</span></p>
+          </div>
+        </div>
+      </article>
+
+      <article class="project reveal">
+        <div class="project__frame">
+          <div class="project__bar" aria-hidden="true"><span></span><span></span><span></span><em class="mono">Power BI · DIRIS Lima Sur</em></div>
+          <a href="https://app.powerbi.com/view?r=eyJrIjoiMjdhOTkzN2MtMTBmYy00ODM1LTllYjYtODQ0NzYwZGMyMzM3IiwidCI6IjQzYzEyNGRiLWYyMzAtNGI4Ni05NDlkLTVhMGQyYTZhN2Y3MSJ9" target="_blank" rel="noopener"><img src="assets/dashboard-indicadores-diris.jpg" alt="Tablero de control y seguimiento de indicadores de desempeño con resumen de fichas y medidores por indicador" loading="lazy" width="1280" height="798"></a>
+        </div>
+        <div class="project__body">
+          <div class="project__main">
+            <p class="mono accent tag">power bi · indicadores de desempeño</p>
+            <h3>Tablero de control de indicadores de desempeño</h3>
+            <p>Tablero de control para DIRIS Lima Sur que sigue 22 fichas de indicadores de 10 programas sanitarios. El resumen muestra cuántas fichas están en meta, en proceso o sin avance, y cada ficha tiene un medidor con su meta y acceso a reporte, PDF y detalle.</p>
+            <div class="project__links">
+              <a class="btn btn--primary" href="https://app.powerbi.com/view?r=eyJrIjoiMjdhOTkzN2MtMTBmYy00ODM1LTllYjYtODQ0NzYwZGMyMzM3IiwidCI6IjQzYzEyNGRiLWYyMzAtNGI4Ni05NDlkLTVhMGQyYTZhN2Y3MSJ9" target="_blank" rel="noopener">Ver dashboard en vivo ↗</a>
+            </div>
+          </div>
+          <div class="project__side">
+            <ul class="bullets">
+              <li>Filtros por año y mes, RIS, distrito y establecimiento.</li>
+              <li>Semáforo de cumplimiento: en meta, entre 30 % y 70 %, y menor a 30 %.</li>
+              <li>Fichas agrupadas por curso de vida y programa.</li>
+            </ul>
+            <p class="mono chips"><span>Power BI</span><span>DAX</span><span>SQL Server</span><span>Excel</span></p>
+          </div>
+        </div>
+      </article>
+
+      <article class="project reveal">
+        <div class="project__frame">
+          <div class="project__bar" aria-hidden="true"><span></span><span></span><span></span><em class="mono">HIS MINSA · Consulta de Datos V9</em></div>
+          <a href="assets/reporteador-his.jpg" target="_blank" rel="noopener"><img class="project__main-img" src="assets/reporteador-his.jpg" alt="Aplicación de escritorio HIS MINSA Consulta de Datos con filtros por fechas, red, microred, establecimiento y etapas de vida" loading="lazy" width="1600" height="860"></a>
+          <div class="thumbs" role="group" aria-label="Capturas del reporteador">
+            <button type="button" aria-pressed="true" data-src="assets/reporteador-his.jpg" data-alt="Aplicación de escritorio HIS MINSA Consulta de Datos con filtros por fechas, red, microred, establecimiento y etapas de vida"><img src="assets/reporteador-his.jpg" alt="" loading="lazy" width="1600" height="860"><span>Consulta de datos</span></button>
+            <button type="button" aria-pressed="false" data-src="assets/reporteador-conexion.jpg" data-alt="Ventana de configuración de conexión a la base de datos HIS MINSA con acceso por servidor local, cliente LAN o IP directa"><img src="assets/reporteador-conexion.jpg" alt="" loading="lazy" width="379" height="449"><span>Conexión en red</span></button>
+          </div>
+        </div>
+        <div class="project__body">
+          <div class="project__main">
+            <p class="mono accent tag">aplicación de escritorio · en red local</p>
+            <h3>Reporteador HIS MINSA para coordinadores</h3>
+            <p>Aplicación local que funciona en la red de la institución para que los coordinadores consulten y exporten la información del HIS por su cuenta, sin depender de pedidos manuales a estadística.</p>
+          </div>
+          <div class="project__side">
+            <ul class="bullets">
+              <li>Consulta general, seguimiento de pacientes, análisis dinámico, gráficos, plano horizontal y Reporte 40.</li>
+              <li>Filtros por fechas, DISA, red, microred, establecimiento, etapa de vida, códigos y DNI.</li>
+              <li>Conexión por servidor local, cliente LAN o IP directa a la base HIS en SQL Server.</li>
+              <li>Exportación a Excel y consultas optimizadas con paginación.</li>
+            </ul>
+            <p class="mono chips"><span>SQL Server</span><span>Aplicación de escritorio</span><span>Red local</span><span>Excel</span></p>
+          </div>
+        </div>
+      </article>
+
+      <div class="grid2">
+        <article class="card reveal">
+          <p class="mono accent tag">gestión de datos</p>
+          <h3>Coordinación del FED y reportes HIS</h3>
+          <p>Consolidado de reportes de toda la Red de Salud para el Fondo de Estímulo al Desempeño y automatización de reportes HIS MINSA con SQL Server y Visual Basic.</p>
+          <p class="mono chips"><span>SQL Server</span><span>Visual Basic</span><span>Power Query</span></p>
+        </article>
+        <article class="card reveal">
+          <p class="mono accent tag">infraestructura</p>
+          <h3>Soporte, redes y servidores</h3>
+          <p>Administración de sistemas institucionales (SGD, REFCON, CNV, SINADEF, SUSALUD, SIAGIE), redes y servidores Windows Server en salud y educación.</p>
+          <p class="mono chips"><span>Windows Server</span><span>Redes</span><span>Soporte</span></p>
+        </article>
+      </div>
+    </section>
+    <section id="experiencia" class="wrap section">
+      <h2 class="section__title">// experiencia</h2>
+      <ol class="timeline">
+        <li class="reveal">
+          <p class="mono muted">06/2023 – 09/2026</p>
+          <div>
+            <h3>Estadístico Informático</h3>
+            <p class="place">Red de Salud Puerto Inca</p>
+            <p>Dashboards en Power BI, automatización de reportes HIS MINSA, procesamiento de datos en SQL Server, Excel y Visual Basic, coordinación del FED y soporte de sistemas, redes y servidores.</p>
+          </div>
+        </li>
+        <li class="reveal">
+          <p class="mono muted">04/2023 – 06/2023</p>
+          <div>
+            <h3>Coordinador de Innovación y Soporte Tecnológico</h3>
+            <p class="place">UGEL Leoncio Prado</p>
+            <p>Administración de Microsoft Server 2012, soporte del SIAGIE, capacitación tecnológica a docentes y mantenimiento de equipos.</p>
+          </div>
+        </li>
+        <li class="reveal">
+          <p class="mono muted">02/2023 – 04/2023</p>
+          <div>
+            <h3>Practicante Profesional</h3>
+            <p class="place">UGEL Pachitea</p>
+            <p>Mantenimiento de equipos, apoyo en NEXUS y SIGA, y gestión documentaria en el SGD.</p>
+          </div>
+        </li>
+        <li class="reveal">
+          <p class="mono muted">11/2022 – 12/2022</p>
+          <div>
+            <h3>Asistente</h3>
+            <p class="place">UGEL Puerto Inca</p>
+            <p>Registro de pedidos de viáticos en SIGA, actualización de órdenes de servicio y compras en SIGA y SEACE, y elaboración y digitalización de informes.</p>
+          </div>
+        </li>
+        <li class="reveal">
+          <p class="mono muted">07/2022 – 10/2022</p>
+          <div>
+            <h3>Practicante</h3>
+            <p class="place">UGEL Puerto Inca</p>
+            <p>Administración del Sistema de Gestión Documentaria, soporte informático a las áreas, consolidación de asistencias, planillas e informes.</p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <section id="stack" class="wrap section">
+      <h2 class="section__title">// stack</h2>
+      <div class="grid3">
+        <div class="card reveal">
+          <h3>Backend con Python</h3>
+          <p class="mono list">Python · FastAPI · APIs REST · NumPy · Pandas · Polars</p>
+        </div>
+        <div class="card reveal">
+          <h3>Servidores y despliegue</h3>
+          <p class="mono list">Ubuntu Server · Nginx · Windows Server · Redes</p>
+        </div>
+        <div class="card reveal">
+          <h3>Bases de datos</h3>
+          <p class="mono list">PostgreSQL · SQL Server · MySQL</p>
+        </div>
+        <div class="card reveal">
+          <h3>Análisis y BI</h3>
+          <p class="mono list">Power BI · DAX · Lenguaje M · Excel avanzado · Python y R en Power BI</p>
+        </div>
+        <div class="card reveal">
+          <h3>Web y escritorio</h3>
+          <p class="mono list">JavaScript · HTML · CSS · PHP · Visual Basic</p>
+        </div>
+        <div class="card reveal">
+          <h3>Sistemas del Estado</h3>
+          <p class="mono list">HIS MINSA · SGD · SIAGIE · SIGA · SEACE · SIAF · SINADEF · SUSALUD</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="sobre" class="wrap section about">
+      <div>
+        <h2 class="section__title">// sobre mí</h2>
+        <p>Soy Ingeniero de Sistemas colegiado por la UNHEVAL y Magíster en Tecnologías de la Información y Comunicación. He trabajado en salud y educación pública, donde aprendí que un buen dato solo sirve si llega claro a quien toma la decisión.</p>
+        <p>Hoy desarrollo backends con Python y FastAPI sobre PostgreSQL, los despliego en servidores Ubuntu con Nginx y analizo datos con Pandas, Polars y Power BI. Mi experiencia viene del sector público, pero las herramientas que construyo sirven a cualquier organización.</p>
+        <p>Desarrollo sistemas web, diseño dashboards, automatizo reportes con apoyo de IA y administro plataformas institucionales para que los equipos dediquen menos tiempo a consolidar y más a actuar.</p>
+      </div>
+      <div class="about__lists">
+        <div class="card">
+          <h3>Formación</h3>
+          <ul class="plain">
+            <li><strong>Maestría en TIC</strong> · UNHEVAL (2023–2026)</li>
+            <li><strong>Ingeniería de Sistemas</strong> · UNHEVAL (2018–2022)</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Cursos</h3>
+          <ul class="plain">
+            <li>SQL Server para Data Analytics y Machine Learning</li>
+            <li>Integración de Python y R en Power BI</li>
+            <li>Ciberseguridad · OEA</li>
+            <li>Sistemas Administrativos del Estado: SIAF, SIGA, SEACE</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Distinciones</h3>
+          <ul class="plain">
+            <li>Quinto Superior · UNHEVAL</li>
+            <li>Becario PRONABEC desde 2021</li>
+            <li>Honor al mérito · Escuela de Posgrado UNHEVAL</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contacto" class="footer">
+    <div class="wrap footer__inner">
+      <div>
+        <p class="mono footer__cmd">$ contactar --email <a href="mailto:maykpl20@gmail.com">maykpl20@gmail.com</a></p>
+        <p class="muted">¿Necesitas un backend, un dashboard, automatizar reportes o apoyo en TI? Escríbeme.</p>
+      </div>
+      <div class="footer__links">
+        <a href="https://wa.me/51910536928?text=Hola%20Waldo%2C%20vi%20tu%20portafolio%20y%20me%20gustar%C3%ADa%20conversar." target="_blank" rel="noopener">WhatsApp: 910 536 928</a>
+        <a href="https://www.linkedin.com/in/wmaykpl20" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://github.com/wmayk1999" target="_blank" rel="noopener">GitHub</a>
+        <a href="assets/CV_Waldo_Presentacion.pdf" download>CV (PDF)</a>
+      </div>
+    </div>
+    <p class="wrap mono muted small">© <span id="anio">2026</span> Waldo Maykin Presentación Lino</p>
+  </footer>
+
+  <a class="wa-float" href="https://wa.me/51910536928?text=Hola%20Waldo%2C%20vi%20tu%20portafolio%20y%20me%20gustar%C3%ADa%20conversar." target="_blank" rel="noopener" aria-label="Escribir por WhatsApp"><svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.66 15l-1.3 4.76 4.88-1.28A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.18-1.14l-.3-.18-2.9.76.78-2.83-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.14c-.25-.12-1.46-.72-1.69-.8-.23-.08-.39-.12-.55.12-.16.25-.63.8-.78.96-.14.16-.29.18-.53.06a6.7 6.7 0 0 1-3.32-2.9c-.25-.43.25-.4.72-1.33.08-.16.04-.3-.02-.42l-.75-1.8c-.2-.48-.4-.41-.55-.42h-.47a.9.9 0 0 0-.65.3 2.74 2.74 0 0 0-.86 2.04 4.76 4.76 0 0 0 1 2.53 10.9 10.9 0 0 0 4.18 3.7c1.56.67 2.17.73 2.95.61.47-.07 1.46-.6 1.67-1.18.2-.58.2-1.08.14-1.18-.06-.1-.22-.16-.47-.28Z"/></svg></a>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
